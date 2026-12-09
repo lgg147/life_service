@@ -7,23 +7,29 @@ import com.hmdp.entity.VoucherOrder;
 import com.hmdp.mapper.VoucherOrderMapper;
 import com.hmdp.service.ISeckillVoucherService;
 import com.hmdp.service.IVoucherOrderService;
+import com.hmdp.utils.RedisConstants;
 import com.hmdp.utils.RedisIdWorker;
 import com.hmdp.utils.UserHolder;
 import lombok.extern.slf4j.Slf4j;
 import org.redisson.api.RLock;
 import org.redisson.api.RedissonClient;
 import org.springframework.core.io.ClassPathResource;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.data.redis.connection.stream.*;
+import org.springframework.data.redis.core.RedisCallback;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.data.redis.core.script.DefaultRedisScript;
 import org.springframework.stereotype.Service;
 
 import javax.annotation.PostConstruct;
 import javax.annotation.Resource;
+import java.nio.charset.StandardCharsets;
 import java.time.Duration;
+import java.time.LocalDateTime;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
@@ -60,8 +66,29 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
 
     private static final ExecutorService SECKILL_ORDER_EXECUTOR = Executors.newSingleThreadExecutor();
 
+    /**
+     * 本地售罄标记：voucherId -> 秒杀活动结束时间。
+     * 库存耗尽后记录标记，活动结束前所有请求直接在本地快速失败，不再执行 Lua 和访问 Redis；
+     * 标记有效期与活动结束时间对齐，活动结束后自动失效放行。
+     * 注意：若后续支持库存回补（如超时关单回流），回补成功后需移除对应标记。
+     */
+    private static final Map<Long, LocalDateTime> SOLD_OUT_MARKERS = new ConcurrentHashMap<>();
+
     @PostConstruct
     private void init() {
+        // 启动时自动创建 stream.orders 消费组（MKSTREAM：流不存在时也创建），避免 NOGROUP 异常
+        try {
+            stringRedisTemplate.execute((RedisCallback<Object>) connection -> connection.execute(
+                    "XGROUP",
+                    "CREATE".getBytes(StandardCharsets.UTF_8),
+                    "stream.orders".getBytes(StandardCharsets.UTF_8),
+                    "g1".getBytes(StandardCharsets.UTF_8),
+                    "0".getBytes(StandardCharsets.UTF_8),
+                    "MKSTREAM".getBytes(StandardCharsets.UTF_8)));
+            log.info("stream.orders 消费组 g1 创建成功");
+        } catch (Exception e) {
+            log.warn("stream.orders 消费组已存在，跳过创建: {}", e.getMessage());
+        }
         SECKILL_ORDER_EXECUTOR.submit(new VoucherOrderHandler());
     }
 
@@ -89,7 +116,9 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
                     // 3.创建订单
                     createVoucherOrder(voucherOrder);
                     // 4.确认消息 XACK
-                    stringRedisTemplate.opsForStream().acknowledge("s1", "g1", record.getId());
+                    // 注意：此处流名必须与实际流一致（stream.orders），
+                    // ACK 到错误的流名会静默失败，导致已处理消息永久滞留 Pending List
+                    stringRedisTemplate.opsForStream().acknowledge(RedisConstants.STREAM_ORDER_KEY, "g1", record.getId());
                 } catch (Exception e) {
                     log.error("处理订单异常", e);
                     handlePendingList();
@@ -118,7 +147,9 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
                     // 3.创建订单
                     createVoucherOrder(voucherOrder);
                     // 4.确认消息 XACK
-                    stringRedisTemplate.opsForStream().acknowledge("s1", "g1", record.getId());
+                    // 注意：此处流名必须与实际流一致（stream.orders），
+                    // ACK 到错误的流名会静默失败，导致已处理消息永久滞留 Pending List
+                    stringRedisTemplate.opsForStream().acknowledge(RedisConstants.STREAM_ORDER_KEY, "g1", record.getId());
                 } catch (Exception e) {
                     log.error("处理订单异常", e);
                 }
@@ -147,7 +178,13 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
     private void createVoucherOrder(VoucherOrder voucherOrder) {
         Long userId = voucherOrder.getUserId();
         Long voucherId = voucherOrder.getVoucherId();
-        // 创建锁对象
+        // 1.消费幂等前置校验：事务已提交但ACK失败的消息会重复投递，此时订单已存在，
+        //   直接幂等跳过（由调用方正常ACK），不再执行库存扣减和订单创建
+        if (getById(voucherOrder.getId()) != null) {
+            log.warn("订单已存在，重复消息幂等跳过，orderId: {}", voucherOrder.getId());
+            return;
+        }
+        // 2.创建锁对象
         RLock redisLock = redissonClient.getLock("lock:order:" + userId);
         // 尝试获取锁
         boolean isLock = redisLock.tryLock();
@@ -179,8 +216,12 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
                 return;
             }
 
-            // 7.创建订单
-            save(voucherOrder);
+            // 7.创建订单，并发极端场景下由用户券联合唯一索引兜底拦截重复订单
+            try {
+                save(voucherOrder);
+            } catch (DuplicateKeyException e) {
+                log.warn("命中联合唯一索引，兜底拦截重复订单，orderId: {}", voucherOrder.getId());
+            }
         } finally {
             // 释放锁
             redisLock.unlock();
@@ -189,6 +230,14 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
 
     @Override
     public Result seckillVoucher(Long voucherId) {
+        // 0.本地售罄标记快速失败：标记仍在有效期内直接拦截；活动结束后移除过期标记并放行
+        LocalDateTime soldOutEndTime = SOLD_OUT_MARKERS.get(voucherId);
+        if (soldOutEndTime != null) {
+            if (LocalDateTime.now().isBefore(soldOutEndTime)) {
+                return Result.fail("库存不足");
+            }
+            SOLD_OUT_MARKERS.remove(voucherId);
+        }
         Long userId = UserHolder.getUser().getId();
         long orderId = redisIdWorker.nextId("order");
         // 1.执行lua脚本
@@ -200,8 +249,14 @@ public class VoucherOrderServiceImpl extends ServiceImpl<VoucherOrderMapper, Vou
         int r = result.intValue();
         // 2.判断结果是否为0
         if (r != 0) {
-            // 2.1.不为0 ，代表没有购买资格
-            return Result.fail(r == 1 ? "库存不足" : "不能重复下单");
+            if (r == 1) {
+                // 2.1.库存耗尽：记录本地售罄标记（有效期至活动结束），后续请求快速失败，
+                //     减少无效 Lua 执行与 Redis 访问
+                SOLD_OUT_MARKERS.put(voucherId, seckillVoucherService.getById(voucherId).getEndTime());
+                return Result.fail("库存不足");
+            }
+            // 2.2.为2，代表不能重复下单
+            return Result.fail("不能重复下单");
         }
         // 3.返回订单id
         return Result.ok(orderId);

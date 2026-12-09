@@ -1,0 +1,34 @@
+{
+  "seckill" : {
+    "transaction" : "seckill",
+    "sampleCount" : 5000,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 6.23360000000001,
+    "medianResTime" : 3.0,
+    "minResTime" : 1.0,
+    "maxResTime" : 109.0,
+    "pct1ResTime" : 11.0,
+    "pct2ResTime" : 16.0,
+    "pct3ResTime" : 67.98999999999978,
+    "throughput" : 2942.9075927015892,
+    "receivedKBytesPerSec" : 620.6684078869923,
+    "sentKBytesPerSec" : 787.4576957033548
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 5000,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 6.23360000000001,
+    "medianResTime" : 3.0,
+    "minResTime" : 1.0,
+    "maxResTime" : 109.0,
+    "pct1ResTime" : 11.0,
+    "pct2ResTime" : 16.0,
+    "pct3ResTime" : 67.98999999999978,
+    "throughput" : 2942.9075927015892,
+    "receivedKBytesPerSec" : 620.6684078869923,
+    "sentKBytesPerSec" : 787.4576957033548
+  }
+}

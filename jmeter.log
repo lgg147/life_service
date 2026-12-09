@@ -1,0 +1,731 @@
+2026-11-30 13:24:34,955 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 13:24:34,974 INFO o.a.j.JMeter: Loading user properties from: C:\Users\14795\.cache\apache-jmeter-5.6.3\bin\user.properties
+2026-11-30 13:24:34,976 INFO o.a.j.JMeter: Loading system properties from: C:\Users\14795\.cache\apache-jmeter-5.6.3\bin\system.properties
+2026-11-30 13:24:34,976 INFO o.a.j.JMeter: Setting JMeter property: threads=200
+2026-11-30 13:24:34,976 INFO o.a.j.JMeter: Setting JMeter property: ramp=2
+2026-11-30 13:24:34,976 INFO o.a.j.JMeter: Setting JMeter property: loops=25
+2026-11-30 13:24:34,976 INFO o.a.j.JMeter: Setting JMeter property: voucherId=10
+2026-11-30 13:24:34,982 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: java.version=17.0.11
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: file.encoding=GBK
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-11-30 13:24:34,983 INFO o.a.j.JMeter: Available Processors =20
+2026-11-30 13:24:34,990 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 13:24:34,991 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 13:24:34,991 INFO o.a.j.JMeter: JMeterHome=C:\Users\14795\.cache\apache-jmeter-5.6.3
+2026-11-30 13:24:34,991 INFO o.a.j.JMeter: user.dir  =D:\黑马点评\hm-dianping
+2026-11-30 13:24:34,992 INFO o.a.j.JMeter: PWD       =D:\黑马点评\hm-dianping
+2026-11-30 13:24:34,993 INFO o.a.j.JMeter: IP: 192.168.0.100 Name: LXD FullName: LXD
+2026-11-30 13:24:35,003 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'d:\黑马点评\hm-dianping\tools\jmeter\results_sync\report'
+2026-11-30 13:24:35,008 INFO o.a.j.s.FileServer: Default base='D:\黑马点评\hm-dianping'
+2026-11-30 13:24:35,009 INFO o.a.j.s.FileServer: Set new base='d:\黑马点评\hm-dianping\tools\jmeter'
+2026-11-30 13:24:35,207 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 13:24:35,227 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 13:24:35,229 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 13:24:35,232 INFO o.a.j.s.SaveService: Loading file: d:\黑马点评\hm-dianping\tools\jmeter\seckill_test.jmx
+2026-11-30 13:24:35,277 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 13:24:35,277 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 13:24:35,278 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 13:24:35,278 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 13:24:35,278 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 13:24:35,278 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 13:24:35,284 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 13:24:35,292 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-11-30 13:24:35,292 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: d:\黑马点评\hm-dianping\tools\jmeter\results_sync\results.jtl
+2026-11-30 13:24:35,293 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\14795\.cache\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-11-30 13:24:35,293 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-11-30 13:24:35,296 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-11-30 13:24:35,299 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-11-30 13:24:35,300 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-11-30 13:24:35,303 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,303 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,303 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,303 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-11-30 13:24:35,305 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-11-30 13:24:35,315 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 13:24:35,316 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 13:24:35,316 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 13:24:35,321 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 13:24:35,321 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 13:24:35,389 INFO o.a.j.JMeter: Running test (1796016275388)
+2026-11-30 13:24:35,397 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : SeckillUsers
+2026-11-30 13:24:35,398 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group SeckillUsers.
+2026-11-30 13:24:35,398 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 13:24:35,398 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=2 delayedStart=false
+2026-11-30 13:24:35,475 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-30 13:24:35,475 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 13:24:35,585 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-1
+2026-11-30 13:24:35,590 INFO o.a.j.s.FileServer: Stored: tokens.csv Alias: tokens.csv@All
+2026-11-30 13:24:35,592 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-2
+2026-11-30 13:24:35,601 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-3
+2026-11-30 13:24:35,609 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-4
+2026-11-30 13:24:35,619 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-5
+2026-11-30 13:24:35,631 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-6
+2026-11-30 13:24:35,641 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-7
+2026-11-30 13:24:35,649 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-8
+2026-11-30 13:24:35,657 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-9
+2026-11-30 13:24:35,666 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-10
+2026-11-30 13:24:35,668 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LXD
+2026-11-30 13:24:35,678 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-11
+2026-11-30 13:24:35,684 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 13:24:35,688 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-12
+2026-11-30 13:24:35,693 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 13:24:35,693 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 13:24:35,693 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 13:24:35,693 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 13:24:35,694 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-13
+2026-11-30 13:24:35,707 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-14
+2026-11-30 13:24:35,712 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-15
+2026-11-30 13:24:35,722 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-16
+2026-11-30 13:24:35,732 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-17
+2026-11-30 13:24:35,743 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-18
+2026-11-30 13:24:35,752 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-19
+2026-11-30 13:24:35,764 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-20
+2026-11-30 13:24:35,771 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-21
+2026-11-30 13:24:35,781 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-22
+2026-11-30 13:24:35,791 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-23
+2026-11-30 13:24:35,800 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-24
+2026-11-30 13:24:35,808 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-25
+2026-11-30 13:24:35,818 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-26
+2026-11-30 13:24:35,830 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-27
+2026-11-30 13:24:35,838 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-28
+2026-11-30 13:24:35,848 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-29
+2026-11-30 13:24:35,859 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-30
+2026-11-30 13:24:35,867 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-31
+2026-11-30 13:24:35,875 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-32
+2026-11-30 13:24:35,885 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-33
+2026-11-30 13:24:35,895 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-34
+2026-11-30 13:24:35,906 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-35
+2026-11-30 13:24:35,916 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-36
+2026-11-30 13:24:35,926 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-37
+2026-11-30 13:24:35,933 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-38
+2026-11-30 13:24:35,942 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-39
+2026-11-30 13:24:35,953 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-40
+2026-11-30 13:24:35,962 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-41
+2026-11-30 13:24:35,971 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-42
+2026-11-30 13:24:35,980 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-43
+2026-11-30 13:24:35,989 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-44
+2026-11-30 13:24:35,999 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-45
+2026-11-30 13:24:36,009 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-46
+2026-11-30 13:24:36,019 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-47
+2026-11-30 13:24:36,029 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-48
+2026-11-30 13:24:36,039 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-49
+2026-11-30 13:24:36,045 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-50
+2026-11-30 13:24:36,058 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-51
+2026-11-30 13:24:36,066 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-52
+2026-11-30 13:24:36,074 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-53
+2026-11-30 13:24:36,083 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-54
+2026-11-30 13:24:36,093 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-55
+2026-11-30 13:24:36,104 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-56
+2026-11-30 13:24:36,113 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-57
+2026-11-30 13:24:36,121 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-58
+2026-11-30 13:24:36,131 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-59
+2026-11-30 13:24:36,141 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-60
+2026-11-30 13:24:36,151 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-61
+2026-11-30 13:24:36,162 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-62
+2026-11-30 13:24:36,173 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-63
+2026-11-30 13:24:36,180 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-64
+2026-11-30 13:24:36,190 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-65
+2026-11-30 13:24:36,200 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-66
+2026-11-30 13:24:36,208 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-67
+2026-11-30 13:24:36,222 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-68
+2026-11-30 13:24:36,228 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-69
+2026-11-30 13:24:36,240 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-70
+2026-11-30 13:24:36,248 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-71
+2026-11-30 13:24:36,258 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-72
+2026-11-30 13:24:36,269 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-73
+2026-11-30 13:24:36,277 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-74
+2026-11-30 13:24:36,286 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-75
+2026-11-30 13:24:36,296 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-76
+2026-11-30 13:24:36,305 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-77
+2026-11-30 13:24:36,314 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-78
+2026-11-30 13:24:36,324 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-79
+2026-11-30 13:24:36,336 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-80
+2026-11-30 13:24:36,344 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-81
+2026-11-30 13:24:36,353 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-82
+2026-11-30 13:24:36,365 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-83
+2026-11-30 13:24:36,372 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-84
+2026-11-30 13:24:36,383 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-85
+2026-11-30 13:24:36,391 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-86
+2026-11-30 13:24:36,402 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-87
+2026-11-30 13:24:36,411 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-88
+2026-11-30 13:24:36,420 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-89
+2026-11-30 13:24:36,430 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-90
+2026-11-30 13:24:36,442 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-91
+2026-11-30 13:24:36,450 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-92
+2026-11-30 13:24:36,461 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-93
+2026-11-30 13:24:36,470 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-94
+2026-11-30 13:24:36,480 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-95
+2026-11-30 13:24:36,489 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-96
+2026-11-30 13:24:36,499 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-97
+2026-11-30 13:24:36,505 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-98
+2026-11-30 13:24:36,517 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-99
+2026-11-30 13:24:36,527 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-100
+2026-11-30 13:24:36,539 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-101
+2026-11-30 13:24:36,548 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-102
+2026-11-30 13:24:36,557 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-103
+2026-11-30 13:24:36,565 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-104
+2026-11-30 13:24:36,577 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-105
+2026-11-30 13:24:36,595 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-106
+2026-11-30 13:24:36,597 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-107
+2026-11-30 13:24:36,605 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-108
+2026-11-30 13:24:36,615 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-109
+2026-11-30 13:24:36,625 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-110
+2026-11-30 13:24:36,635 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-111
+2026-11-30 13:24:36,647 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-112
+2026-11-30 13:24:36,657 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-113
+2026-11-30 13:24:36,666 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-114
+2026-11-30 13:24:36,677 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-115
+2026-11-30 13:24:36,686 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-116
+2026-11-30 13:24:36,697 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-117
+2026-11-30 13:24:36,704 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-118
+2026-11-30 13:24:36,714 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-119
+2026-11-30 13:24:36,723 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-120
+2026-11-30 13:24:36,734 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-121
+2026-11-30 13:24:36,743 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-122
+2026-11-30 13:24:36,754 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-123
+2026-11-30 13:24:36,764 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-124
+2026-11-30 13:24:36,773 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-125
+2026-11-30 13:24:36,783 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-126
+2026-11-30 13:24:36,794 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-127
+2026-11-30 13:24:36,814 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-128
+2026-11-30 13:24:36,816 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-129
+2026-11-30 13:24:36,821 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-130
+2026-11-30 13:24:36,832 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-131
+2026-11-30 13:24:36,840 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-132
+2026-11-30 13:24:36,851 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-133
+2026-11-30 13:24:36,860 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-134
+2026-11-30 13:24:36,878 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-136
+2026-11-30 13:24:36,880 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-135
+2026-11-30 13:24:36,887 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-137
+2026-11-30 13:24:36,900 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-138
+2026-11-30 13:24:36,910 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-139
+2026-11-30 13:24:36,916 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-140
+2026-11-30 13:24:36,928 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-141
+2026-11-30 13:24:36,940 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-142
+2026-11-30 13:24:36,949 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-143
+2026-11-30 13:24:36,959 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-144
+2026-11-30 13:24:36,969 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-145
+2026-11-30 13:24:36,979 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-146
+2026-11-30 13:24:36,989 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-147
+2026-11-30 13:24:37,005 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-148
+2026-11-30 13:24:37,005 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-149
+2026-11-30 13:24:37,016 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-150
+2026-11-30 13:24:37,026 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-151
+2026-11-30 13:24:37,037 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-152
+2026-11-30 13:24:37,044 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-153
+2026-11-30 13:24:37,055 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-154
+2026-11-30 13:24:37,064 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-155
+2026-11-30 13:24:37,075 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-156
+2026-11-30 13:24:37,085 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-157
+2026-11-30 13:24:37,093 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-158
+2026-11-30 13:24:37,104 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-159
+2026-11-30 13:24:37,112 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-160
+2026-11-30 13:24:37,122 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-161
+2026-11-30 13:24:37,133 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-162
+2026-11-30 13:24:37,142 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-163
+2026-11-30 13:24:37,152 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-164
+2026-11-30 13:24:37,160 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-165
+2026-11-30 13:24:37,172 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-166
+2026-11-30 13:24:37,180 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-167
+2026-11-30 13:24:37,188 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-168
+2026-11-30 13:24:37,199 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-169
+2026-11-30 13:24:37,209 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-170
+2026-11-30 13:24:37,219 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-171
+2026-11-30 13:24:37,231 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-172
+2026-11-30 13:24:37,235 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-173
+2026-11-30 13:24:37,249 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-174
+2026-11-30 13:24:37,260 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-175
+2026-11-30 13:24:37,266 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-176
+2026-11-30 13:24:37,277 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-177
+2026-11-30 13:24:37,287 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-178
+2026-11-30 13:24:37,298 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-179
+2026-11-30 13:24:37,306 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-180
+2026-11-30 13:24:37,317 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-181
+2026-11-30 13:24:37,326 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-182
+2026-11-30 13:24:37,335 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-183
+2026-11-30 13:24:37,345 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-184
+2026-11-30 13:24:37,355 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-185
+2026-11-30 13:24:37,366 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-186
+2026-11-30 13:24:37,373 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-187
+2026-11-30 13:24:37,384 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-188
+2026-11-30 13:24:37,392 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-189
+2026-11-30 13:24:37,406 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-190
+2026-11-30 13:24:37,413 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-191
+2026-11-30 13:24:37,424 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-192
+2026-11-30 13:24:37,432 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-193
+2026-11-30 13:24:37,442 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-194
+2026-11-30 13:24:37,451 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-195
+2026-11-30 13:24:37,463 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-196
+2026-11-30 13:24:37,471 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-197
+2026-11-30 13:24:37,482 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-198
+2026-11-30 13:24:37,490 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-199
+2026-11-30 13:24:37,499 INFO o.a.j.t.JMeterThread: Thread started: SeckillUsers 1-200
+2026-11-30 13:24:40,056 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-10
+2026-11-30 13:24:40,057 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-10
+2026-11-30 13:24:40,057 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-7
+2026-11-30 13:24:40,058 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-7
+2026-11-30 13:24:40,061 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-90
+2026-11-30 13:24:40,061 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-90
+2026-11-30 13:24:40,072 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-78
+2026-11-30 13:24:40,074 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-78
+2026-11-30 13:24:40,077 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-63
+2026-11-30 13:24:40,077 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-63
+2026-11-30 13:24:40,078 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-9
+2026-11-30 13:24:40,078 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-9
+2026-11-30 13:24:40,082 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-85
+2026-11-30 13:24:40,082 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-85
+2026-11-30 13:24:40,103 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-23
+2026-11-30 13:24:40,103 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-1
+2026-11-30 13:24:40,104 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-23
+2026-11-30 13:24:40,104 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-1
+2026-11-30 13:24:40,152 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-81
+2026-11-30 13:24:40,152 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-81
+2026-11-30 13:24:40,154 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-71
+2026-11-30 13:24:40,154 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-71
+2026-11-30 13:24:40,154 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-15
+2026-11-30 13:24:40,154 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-15
+2026-11-30 13:24:40,154 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-164
+2026-11-30 13:24:40,154 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-164
+2026-11-30 13:24:40,155 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-39
+2026-11-30 13:24:40,155 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-39
+2026-11-30 13:24:40,156 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-2
+2026-11-30 13:24:40,156 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-2
+2026-11-30 13:24:40,156 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-105
+2026-11-30 13:24:40,156 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-105
+2026-11-30 13:24:40,157 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-3
+2026-11-30 13:24:40,157 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-3
+2026-11-30 13:24:40,158 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-96
+2026-11-30 13:24:40,158 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-96
+2026-11-30 13:24:40,160 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-87
+2026-11-30 13:24:40,160 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-87
+2026-11-30 13:24:40,160 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-33
+2026-11-30 13:24:40,160 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-33
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-74
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-76
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-74
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-76
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-86
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-86
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-62
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-62
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-13
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-13
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-65
+2026-11-30 13:24:40,161 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-65
+2026-11-30 13:24:40,162 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-64
+2026-11-30 13:24:40,162 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-64
+2026-11-30 13:24:40,165 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-80
+2026-11-30 13:24:40,165 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-80
+2026-11-30 13:24:40,166 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-92
+2026-11-30 13:24:40,166 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-92
+2026-11-30 13:24:40,166 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-88
+2026-11-30 13:24:40,166 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-88
+2026-11-30 13:24:40,166 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-57
+2026-11-30 13:24:40,166 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-57
+2026-11-30 13:24:40,167 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-68
+2026-11-30 13:24:40,167 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-79
+2026-11-30 13:24:40,167 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-72
+2026-11-30 13:24:40,167 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-68
+2026-11-30 13:24:40,167 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-79
+2026-11-30 13:24:40,167 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-72
+2026-11-30 13:24:40,168 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-163
+2026-11-30 13:24:40,168 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-163
+2026-11-30 13:24:40,170 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-89
+2026-11-30 13:24:40,170 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-89
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-24
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-24
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-101
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-101
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-91
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-91
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-50
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-50
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-27
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-27
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-36
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-36
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-122
+2026-11-30 13:24:40,172 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-122
+2026-11-30 13:24:40,188 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-58
+2026-11-30 13:24:40,188 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-58
+2026-11-30 13:24:40,243 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-120
+2026-11-30 13:24:40,243 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-120
+2026-11-30 13:24:40,244 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-121
+2026-11-30 13:24:40,244 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-121
+2026-11-30 13:24:40,244 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-83
+2026-11-30 13:24:40,244 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-8
+2026-11-30 13:24:40,247 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-8
+2026-11-30 13:24:40,244 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-177
+2026-11-30 13:24:40,247 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-83
+2026-11-30 13:24:40,247 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-38
+2026-11-30 13:24:40,247 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-177
+2026-11-30 13:24:40,249 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-38
+2026-11-30 13:24:40,249 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-40
+2026-11-30 13:24:40,249 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-5
+2026-11-30 13:24:40,249 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-5
+2026-11-30 13:24:40,249 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-40
+2026-11-30 13:24:40,251 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-45
+2026-11-30 13:24:40,251 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-45
+2026-11-30 13:24:40,251 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-185
+2026-11-30 13:24:40,253 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-185
+2026-11-30 13:24:40,253 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-35
+2026-11-30 13:24:40,253 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-35
+2026-11-30 13:24:40,253 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-188
+2026-11-30 13:24:40,253 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-188
+2026-11-30 13:24:40,254 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-21
+2026-11-30 13:24:40,254 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-21
+2026-11-30 13:24:40,254 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-69
+2026-11-30 13:24:40,254 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-69
+2026-11-30 13:24:40,256 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-182
+2026-11-30 13:24:40,256 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-182
+2026-11-30 13:24:40,257 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-37
+2026-11-30 13:24:40,257 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-37
+2026-11-30 13:24:40,257 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-184
+2026-11-30 13:24:40,257 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-184
+2026-11-30 13:24:40,257 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-93
+2026-11-30 13:24:40,257 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-32
+2026-11-30 13:24:40,258 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-32
+2026-11-30 13:24:40,258 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-93
+2026-11-30 13:24:40,258 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-25
+2026-11-30 13:24:40,258 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-25
+2026-11-30 13:24:40,260 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-77
+2026-11-30 13:24:40,260 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-77
+2026-11-30 13:24:40,260 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-20
+2026-11-30 13:24:40,260 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-20
+2026-11-30 13:24:40,260 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-42
+2026-11-30 13:24:40,260 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-42
+2026-11-30 13:24:40,261 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-84
+2026-11-30 13:24:40,261 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-84
+2026-11-30 13:24:40,262 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-4
+2026-11-30 13:24:40,262 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-4
+2026-11-30 13:24:40,262 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-44
+2026-11-30 13:24:40,262 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-44
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-55
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-55
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-51
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-51
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-31
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-31
+2026-11-30 13:24:40,264 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-28
+2026-11-30 13:24:40,266 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-28
+2026-11-30 13:24:40,266 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-17
+2026-11-30 13:24:40,266 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-17
+2026-11-30 13:24:40,266 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-34
+2026-11-30 13:24:40,267 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-34
+2026-11-30 13:24:40,267 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-113
+2026-11-30 13:24:40,267 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-113
+2026-11-30 13:24:40,267 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-12
+2026-11-30 13:24:40,267 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-12
+2026-11-30 13:24:40,269 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-193
+2026-11-30 13:24:40,269 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-193
+2026-11-30 13:24:40,270 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-49
+2026-11-30 13:24:40,270 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-49
+2026-11-30 13:24:40,270 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-47
+2026-11-30 13:24:40,270 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-102
+2026-11-30 13:24:40,270 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-102
+2026-11-30 13:24:40,270 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-47
+2026-11-30 13:24:40,271 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-75
+2026-11-30 13:24:40,271 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-61
+2026-11-30 13:24:40,271 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-48
+2026-11-30 13:24:40,271 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-75
+2026-11-30 13:24:40,271 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-61
+2026-11-30 13:24:40,271 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-48
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-70
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-26
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-70
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-26
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-46
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-46
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-56
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-56
+2026-11-30 13:24:40,272 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-14
+2026-11-30 13:24:40,273 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-14
+2026-11-30 13:24:40,273 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-104
+2026-11-30 13:24:40,273 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-104
+2026-11-30 13:24:40,274 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-18
+2026-11-30 13:24:40,274 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-18
+2026-11-30 13:24:40,275 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-43
+2026-11-30 13:24:40,275 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-43
+2026-11-30 13:24:40,275 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-19
+2026-11-30 13:24:40,275 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-19
+2026-11-30 13:24:40,275 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-53
+2026-11-30 13:24:40,276 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-53
+2026-11-30 13:24:40,276 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-199
+2026-11-30 13:24:40,276 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-199
+2026-11-30 13:24:40,276 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-173
+2026-11-30 13:24:40,276 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-168
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-173
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-168
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-118
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-54
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-161
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-118
+2026-11-30 13:24:40,278 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-161
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-165
+2026-11-30 13:24:40,277 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-54
+2026-11-30 13:24:40,278 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-165
+2026-11-30 13:24:40,278 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-16
+2026-11-30 13:24:40,278 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-16
+2026-11-30 13:24:40,278 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-179
+2026-11-30 13:24:40,279 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-179
+2026-11-30 13:24:40,279 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-124
+2026-11-30 13:24:40,279 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-124
+2026-11-30 13:24:40,280 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-94
+2026-11-30 13:24:40,280 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-94
+2026-11-30 13:24:40,280 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-66
+2026-11-30 13:24:40,280 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-170
+2026-11-30 13:24:40,282 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-66
+2026-11-30 13:24:40,282 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-170
+2026-11-30 13:24:40,318 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-181
+2026-11-30 13:24:40,318 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-52
+2026-11-30 13:24:40,318 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-119
+2026-11-30 13:24:40,318 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-181
+2026-11-30 13:24:40,318 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-123
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-123
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-52
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-22
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-119
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-22
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-82
+2026-11-30 13:24:40,319 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-82
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-127
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-146
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-156
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-98
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-156
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-41
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-41
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-127
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-146
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-98
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-29
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-196
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-29
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-100
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-100
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-196
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-150
+2026-11-30 13:24:40,321 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-150
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-166
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-166
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-97
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-149
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-97
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-109
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-149
+2026-11-30 13:24:40,322 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-109
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-144
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-195
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-191
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-144
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-195
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-191
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-30
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-30
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-111
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-111
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-151
+2026-11-30 13:24:40,323 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-151
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-135
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-95
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-135
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-95
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-148
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-148
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-137
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-137
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-60
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-60
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-155
+2026-11-30 13:24:40,324 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-155
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-192
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-192
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-160
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-157
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-160
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-154
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-157
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-154
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-112
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-112
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-175
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-175
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-106
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-106
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-117
+2026-11-30 13:24:40,325 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-117
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-172
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-172
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-174
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-176
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-176
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-67
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-174
+2026-11-30 13:24:40,326 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-67
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-116
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-116
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-73
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-190
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-73
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-190
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-125
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-125
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-158
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-158
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-6
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-6
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-147
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-129
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-147
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-129
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-180
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-180
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-171
+2026-11-30 13:24:40,327 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-171
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-198
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-198
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-162
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-162
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-194
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-194
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-186
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-11
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-186
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-11
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-153
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-153
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-142
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-107
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-142
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-107
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-143
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-143
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-103
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-103
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-108
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-183
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-108
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-140
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-140
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-183
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-114
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-59
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-114
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-59
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-99
+2026-11-30 13:24:40,328 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-99
+2026-11-30 13:24:40,330 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-169
+2026-11-30 13:24:40,330 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-169
+2026-11-30 13:24:40,330 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-200
+2026-11-30 13:24:40,330 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-200
+2026-11-30 13:24:40,330 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-189
+2026-11-30 13:24:40,330 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-189
+2026-11-30 13:24:40,355 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-152
+2026-11-30 13:24:40,356 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-152
+2026-11-30 13:24:40,403 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-139
+2026-11-30 13:24:40,404 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-139
+2026-11-30 13:24:40,403 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-115
+2026-11-30 13:24:40,403 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-197
+2026-11-30 13:24:40,404 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-197
+2026-11-30 13:24:40,403 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-132
+2026-11-30 13:24:40,404 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-115
+2026-11-30 13:24:40,404 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-132
+2026-11-30 13:24:40,404 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-167
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-110
+2026-11-30 13:24:40,404 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-133
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-110
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-167
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-133
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-130
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-159
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-130
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-159
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-145
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-145
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-134
+2026-11-30 13:24:40,405 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-134
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-126
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-126
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-128
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-128
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-178
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-138
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-131
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-131
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-178
+2026-11-30 13:24:40,406 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-138
+2026-11-30 13:24:40,488 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-141
+2026-11-30 13:24:40,488 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-187
+2026-11-30 13:24:40,488 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-187
+2026-11-30 13:24:40,488 INFO o.a.j.t.JMeterThread: Thread is done: SeckillUsers 1-136
+2026-11-30 13:24:40,488 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-136
+2026-11-30 13:24:40,488 INFO o.a.j.t.JMeterThread: Thread finished: SeckillUsers 1-141
+2026-11-30 13:24:40,488 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 13:24:40,488 INFO o.a.j.s.FileServer: Close: tokens.csv@All
+2026-11-30 13:24:40,490 INFO o.a.j.r.Summariser: summary =   5000 in 00:00:05 =  980.2/s Avg:   148 Min:     3 Max:  1791 Err:     0 (0.00%)
+2026-11-30 13:24:40,490 INFO o.a.j.JMeter: Generating Dashboard
+2026-11-30 13:24:40,490 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-11-30 13:24:40,526 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-11-30 13:24:40,797 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-11-30 13:24:40,797 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-11-30 13:24:40,809 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-11-30 13:24:40,809 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-11-30 13:24:40,825 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-11-30 13:24:40,836 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-11-30 13:24:40,836 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-11-30 13:24:40,836 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-11-30 13:24:40,986 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-11-30 13:24:40,987 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-11-30 13:24:40,987 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-11-30 13:24:40,988 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 35000 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-11-30 13:24:41,072 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 75000 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 15000 samples
+2026-11-30 13:24:41,075 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 5000 samples
+2026-11-30 13:24:41,078 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 5000 samples produced in 530ms on channel 0
+2026-11-30 13:24:41,078 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-11-30 13:24:41,195 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary?in context
+2026-11-30 13:24:41,195 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-11-30 13:24:41,195 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-11-30 13:24:41,196 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-11-30 13:24:41,197 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to d:\黑马点评\hm-dianping\tools\jmeter\results_sync\report\statistics.json
+2026-11-30 13:24:41,228 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-11-30 13:24:41,231 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: d:\黑马点评\hm-dianping\tools\jmeter\results_sync\report
+2026-11-30 13:24:41,316 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: d:\黑马点评\hm-dianping\tools\jmeter\results_sync\report, creating folder structure
+2026-11-30 13:24:41,319 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Users\14795\.cache\apache-jmeter-5.6.3\bin\report-template' to 'd:\黑马点评\hm-dianping\tools\jmeter\results_sync\report', got message: d:\黑马点评\hm-dianping\tools\jmeter\results_sync\report, found non empty folder with following content [d:\黑马点评\hm-dianping\tools\jmeter\results_sync\report\statistics.json], will be ignored
+2026-11-30 13:24:41,580 INFO o.a.j.JMeter: Dashboard generated

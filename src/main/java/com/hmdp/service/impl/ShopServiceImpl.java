@@ -6,9 +6,14 @@ import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hmdp.dto.Result;
 import com.hmdp.entity.Shop;
 import com.hmdp.mapper.ShopMapper;
+import com.hmdp.mq.RocketMQProducerConfig;
 import com.hmdp.service.IShopService;
 import com.hmdp.utils.CacheClient;
+import com.hmdp.utils.LocalCacheManager;
 import com.hmdp.utils.SystemConstants;
+import lombok.extern.slf4j.Slf4j;
+import org.apache.rocketmq.client.producer.DefaultMQProducer;
+import org.apache.rocketmq.common.message.Message;
 import org.springframework.data.geo.Distance;
 import org.springframework.data.geo.GeoResult;
 import org.springframework.data.geo.GeoResults;
@@ -32,6 +37,7 @@ import static com.hmdp.utils.RedisConstants.*;
  * @author 虎哥
  * @since 2021-12-22
  */
+@Slf4j
 @Service
 public class ShopServiceImpl extends ServiceImpl<ShopMapper, Shop> implements IShopService {
 
@@ -42,38 +48,60 @@ public class ShopServiceImpl extends ServiceImpl<ShopMapper, Shop> implements IS
     @Resource
     private CacheClient cacheClient;
 
+    @Resource
+    private LocalCacheManager localCacheManager;
+
+    @Resource
+    private DefaultMQProducer cacheInvalidateProducer;
+
     @Override
     public Result queryById(Long id) {
-        // 解决缓存穿透
-        Shop shop = cacheClient
-                .queryWithPassThrough(CACHE_SHOP_KEY, id, Shop.class, this::getById, CACHE_SHOP_TTL, TimeUnit.MINUTES);
-
-        // 互斥锁解决缓存击穿
-        // Shop shop = cacheClient
-        //         .queryWithMutex(CACHE_SHOP_KEY, id, Shop.class, this::getById, CACHE_SHOP_TTL, TimeUnit.MINUTES);
-
-        // 逻辑过期解决缓存击穿
-        // Shop shop = cacheClient
-        //         .queryWithLogicalExpire(CACHE_SHOP_KEY, id, Shop.class, this::getById, 20L, TimeUnit.SECONDS);
+        // 1.L1本地Caffeine缓存命中则直接返回，避免跨网络访问Redis
+        Shop shop = localCacheManager.getShop(id);
+        String cacheLevel = "L1-caffeine";
+        if (shop == null) {
+            // 2.L2 Redis缓存（空值缓存防穿透），回源后写入L1
+            shop = cacheClient
+                    .queryWithPassThrough(CACHE_SHOP_KEY, id, Shop.class, this::getById, CACHE_SHOP_TTL, TimeUnit.MINUTES);
+            cacheLevel = "L2-redis";
+            if (shop != null) {
+                localCacheManager.putShop(id, shop);
+            }
+        }
+        log.debug("商户查询命中缓存层级：{}，shopId={}", cacheLevel, id);
 
         if (shop == null) {
             return Result.fail("店铺不存在！");
         }
-        // 7.返回
+        // 3.返回
         return Result.ok(shop);
     }
 
     @Override
-    @Transactional
     public Result update(Shop shop) {
         Long id = shop.getId();
         if (id == null) {
             return Result.fail("店铺id不能为空");
         }
-        // 1.更新数据库
+        // 1.更新数据库。业务上是单行更新，单条语句自带原子性（自动提交），
+        //   保证"先提交数据库、再删缓存"的顺序，避免事务未提交时其他请求回源旧数据重新缓存
         updateById(shop);
-        // 2.删除缓存
-        stringRedisTemplate.delete(CACHE_SHOP_KEY + id);
+        // 2.删除Redis缓存；失败则进入重试队列，由定时任务退避重试（最终一致性补偿）
+        try {
+            stringRedisTemplate.delete(CACHE_SHOP_KEY + id);
+        } catch (Exception e) {
+            stringRedisTemplate.opsForZSet().add(CACHE_DELETE_RETRY_KEY, CACHE_SHOP_KEY + id, System.currentTimeMillis());
+            log.warn("Redis商户缓存删除失败，已加入重试队列，shopId={}", id, e);
+        }
+        // 3.发送RocketMQ广播，通知集群内所有节点（含本节点）失效本地Caffeine缓存；
+        //   发送失败的兜底是本地缓存30s短TTL自然过期
+        try {
+            Message message = RocketMQProducerConfig.buildInvalidateMessage(
+                    RocketMQProducerConfig.TAG_SHOP, id.toString());
+            cacheInvalidateProducer.send(message);
+        } catch (Exception e) {
+            log.warn("本地缓存失效广播发送失败，等待本地缓存短TTL自然过期兜底，shopId={}", id, e);
+        }
         return Result.ok();
     }
 

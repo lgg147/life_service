@@ -255,11 +255,28 @@ CREATE TABLE `tb_voucher_order`  (
   `use_time` timestamp NULL DEFAULT NULL COMMENT '核销时间',
   `refund_time` timestamp NULL DEFAULT NULL COMMENT '退款时间',
   `update_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
-  PRIMARY KEY (`id`) USING BTREE
+  PRIMARY KEY (`id`) USING BTREE,
+  UNIQUE KEY `uk_user_voucher` (`user_id`, `voucher_id`) USING BTREE COMMENT '一人一单最终兜底，消费幂等'
 ) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci ROW_FORMAT = Compact;
 
 -- ----------------------------
 -- Records of tb_voucher_order
 -- ----------------------------
+
+-- ----------------------------
+-- Table structure for tb_stock_compensation
+-- ----------------------------
+DROP TABLE IF EXISTS `tb_stock_compensation`;
+CREATE TABLE `tb_stock_compensation`  (
+  `id` bigint(20) NOT NULL COMMENT '主键，全局ID',
+  `order_id` bigint(20) NOT NULL COMMENT '缺失订单事件的订单号，作为补偿流水号幂等去重',
+  `voucher_id` bigint(20) UNSIGNED NOT NULL COMMENT '优惠券id',
+  `user_id` bigint(20) UNSIGNED NOT NULL COMMENT '下单的用户id',
+  `status` tinyint(1) UNSIGNED NOT NULL DEFAULT 0 COMMENT '补偿状态，0：待补偿；1：已释放',
+  `create_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  `update_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新时间',
+  PRIMARY KEY (`id`) USING BTREE,
+  UNIQUE KEY `uk_order_id` (`order_id`) USING BTREE COMMENT '补偿流水号唯一，防止补偿任务重复执行导致超额回补'
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci ROW_FORMAT = Compact COMMENT='秒杀库存补偿流水表';
 
 SET FOREIGN_KEY_CHECKS = 1;
